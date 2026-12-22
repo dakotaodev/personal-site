@@ -12,7 +12,7 @@ const entries = published(await getCollection('writing')).slice(0, 5);
   <header class="home-intro">
     <h1>Engineer, husband, father, and aspiring independent builder.</h1>
     <p>I’m Dakota. I build production AI systems and write about reliable software, meaningful work, ambition, family, and creating a life with more autonomy.</p>
-    <p class="muted">Principal Software Engineer at Cotality.</p>
+    <p class="muted">Principal software engineer building reliable AI platforms and distributed systems. <a href={sitePath('/work/')}>Selected work</a>.</p>
   </header>
 
   {entries.length > 0 ? <WritingList entries={entries} /> : <p>No writing published yet.</p>}

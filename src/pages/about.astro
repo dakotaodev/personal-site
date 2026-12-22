@@ -1,13 +1,15 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { sitePath } from '../lib/site';
 ---
 
-<SiteLayout title="About" description="About Dakota Oberhauser.">
+<SiteLayout title="About" description="About Dakota Oberhauser, a Principal Software Engineer working on production AI systems and platform engineering who writes about engineering, work, and life.">
   <header class="page-intro"><h1>About</h1></header>
   <div class="prose static-prose">
     <p>I’m Dakota. I’m a principal software engineer, husband, father, runner, and persistent student of systems.</p>
     <p>I care about being useful, learning difficult things, staying healthy, and creating enough autonomy to give my family more time and more choices. My work is mostly in production AI and backend platforms, but this site is where I think across the rest of life too.</p>
     <p>At home, life revolves around my wife, our daughter, and Winston, our Goldendoodle. Away from the keyboard, I’m usually running, reading, making coffee, or turning over an idea for something small I could build.</p>
-    <p>You can reach me at <a href="mailto:dakota.o.dev@gmail.com">dakota.o.dev@gmail.com</a>.</p>
+    <p>For the professional version, see my <a href={sitePath('/work/')}>selected work</a> or <a href={sitePath('/resume/')}>résumé</a>.</p>
+    <p>You can reach me by <a href="mailto:dakota.o.dev@gmail.com">email</a>, or find me on <a href="https://github.com/dakotaodev">GitHub</a> and <a href="https://linkedin.com/in/dakota-oberhauser">LinkedIn</a>.</p>
   </div>
 </SiteLayout>

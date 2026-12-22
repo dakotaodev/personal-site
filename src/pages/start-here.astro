@@ -3,7 +3,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import { sitePath } from '../lib/site';
 ---
 
-<SiteLayout title="Start Here" description="An introduction to Dakota Oberhauser and his writing.">
+<SiteLayout title="Start Here" description="Start with Dakota Oberhauser’s writing, production AI systems work, platform engineering experience, and current interests.">
   <header class="page-intro"><h1>Start here</h1></header>
   <div class="prose static-prose">
     <p>I’m Dakota, a principal software engineer, husband, father, and aspiring independent builder.</p>
@@ -13,8 +13,12 @@ import { sitePath } from '../lib/site';
     <ul>
       <li><a href={sitePath('/writing/')}>Read the latest writing</a></li>
       <li><a href={sitePath('/work/')}>See selected professional work</a></li>
+      <li><a href={sitePath('/resume/')}>Review my résumé</a></li>
       <li><a href={sitePath('/now/')}>See what I’m focused on now</a></li>
       <li><a href={sitePath('/about/')}>Learn more about me</a></li>
     </ul>
+    <!-- Add the first published technical article here; do not link an unpublished draft. -->
+    <h2>Contact</h2>
+    <p><a href="mailto:dakota.o.dev@gmail.com">Email</a> · <a href="https://github.com/dakotaodev">GitHub</a> · <a href="https://linkedin.com/in/dakota-oberhauser">LinkedIn</a></p>
   </div>
 </SiteLayout>

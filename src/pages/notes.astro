@@ -7,7 +7,7 @@ import { published } from '../lib/writing';
 const entries = published(await getCollection('writing')).filter((entry) => entry.data.type !== 'essay');
 ---
 
-<SiteLayout title="Notes" description="Shorter notes from Dakota Oberhauser.">
+<SiteLayout title="Notes" description="Short notes from Dakota Oberhauser on production AI systems, platform engineering, building, work, and life.">
   <header class="page-intro"><h1>Notes</h1><p>Observations that are useful before they become essays.</p></header>
   {entries.length > 0 ? <WritingList entries={entries} /> : <p>No notes published yet.</p>}
 </SiteLayout>
