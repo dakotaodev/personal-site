@@ -1,5 +1,3 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
-
-export const SITE_TITLE = 'Dakota';
-export const SITE_DESCRIPTION = 'Welcome!';
+export const SITE_TITLE = 'Dakota Oberhauser';
+export const SITE_DESCRIPTION =
+  'Writing about reliable software, meaningful work, building, family, and a life with more autonomy.';
