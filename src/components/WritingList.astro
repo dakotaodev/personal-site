@@ -1,0 +1,26 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { entryExcerpt, formattedDate } from '../lib/writing';
+import { postPath } from '../lib/site';
+
+interface Props {
+  entries: CollectionEntry<'writing'>[];
+  showExcerpt?: boolean;
+}
+
+const { entries, showExcerpt = true } = Astro.props;
+---
+
+<div class="writing-list">
+  {entries.map((entry) => (
+    <article class="writing-entry">
+      <h2><a href={postPath(entry.id)}>{entry.data.title}</a></h2>
+      {showExcerpt && <p>{entryExcerpt(entry)}</p>}
+      <div class="entry-meta">
+        <time datetime={entry.data.pubDate.toISOString()}>{formattedDate(entry.data.pubDate)}</time>
+        <span>{entry.data.lane} · {entry.data.type.replace('-', ' ')}</span>
+        <a href={postPath(entry.id)}>Continue reading</a>
+      </div>
+    </article>
+  ))}
+</div>

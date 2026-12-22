@@ -1,0 +1,34 @@
+---
+import { sitePath } from '../lib/site';
+
+const current = Astro.url.pathname.replace(/\/$/, '');
+const links = [
+  ['Home', '/'],
+  ['Start Here', '/start-here/'],
+  ['Writing', '/writing/'],
+  ['Notes', '/notes/'],
+  ['Work', '/work/'],
+  ['Now', '/now/'],
+  ['About', '/about/'],
+  ['Résumé', '/resume/'],
+  ['RSS', '/rss.xml'],
+] as const;
+
+const isActive = (route: string) => {
+  const path = sitePath(route).replace(/\/$/, '');
+  if (route === '/') return current === path;
+  return current === path || current.startsWith(`${path}/`);
+};
+---
+
+<aside class="sidebar">
+  <div class="sidebar-inner">
+    <a class="site-name" href={sitePath('/')}>Dakota Oberhauser</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      {links.map(([label, route]) => (
+        <a href={sitePath(route)} aria-current={isActive(route) ? 'page' : undefined}>{label}</a>
+      ))}
+    </nav>
+    <p class="sidebar-note">Writing about systems,<br />work and a life<br />worth building.</p>
+  </div>
+</aside>

@@ -1,0 +1,13 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import WritingList from '../../components/WritingList.astro';
+import { published } from '../../lib/writing';
+
+const entries = published(await getCollection('writing'));
+---
+
+<SiteLayout title="Writing" description="Essays and notes by Dakota Oberhauser.">
+  <header class="page-intro"><h1>Writing</h1><p>Notes and essays on engineering, building and life.</p></header>
+  <WritingList entries={entries} />
+</SiteLayout>

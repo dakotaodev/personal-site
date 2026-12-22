@@ -1,0 +1,20 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { sitePath } from '../lib/site';
+---
+
+<SiteLayout title="Start Here" description="An introduction to Dakota Oberhauser and his writing.">
+  <header class="page-intro"><h1>Start here</h1></header>
+  <div class="prose static-prose">
+    <p>I’m Dakota, a principal software engineer, husband, father, and aspiring independent builder.</p>
+    <p>Professionally, I work on production AI systems: agent orchestration, backend platforms, evaluation, reliability, and the infrastructure that turns capable models into software people can trust.</p>
+    <p>This site is broader than my job. I write to understand what I’m learning about engineering, ownership, ambition, family, health, and building a life with more autonomy.</p>
+    <h2>Where to begin</h2>
+    <ul>
+      <li><a href={sitePath('/writing/')}>Read the latest writing</a></li>
+      <li><a href={sitePath('/work/')}>See selected professional work</a></li>
+      <li><a href={sitePath('/now/')}>See what I’m focused on now</a></li>
+      <li><a href={sitePath('/about/')}>Learn more about me</a></li>
+    </ul>
+  </div>
+</SiteLayout>
