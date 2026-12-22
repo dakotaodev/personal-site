@@ -2,11 +2,29 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 
-<SiteLayout title="Work" description="Selected work by Dakota Oberhauser.">
-  <header class="page-intro"><h1>Work</h1><p>A little proof, for those who came looking for it.</p></header>
+<SiteLayout title="Work — Production AI and Platform Engineering" description="Selected production AI systems and platform engineering work by Principal Software Engineer Dakota Oberhauser.">
+  <header class="page-intro"><h1>Work</h1><p>A few systems I’ve helped move from ambiguity toward something useful and dependable.</p></header>
   <div class="work-list">
-    <article><p class="work-meta">Cotality · Current</p><h2>Enterprise agent platforms</h2><p>Technical direction for production multi-agent systems, orchestration, tool boundaries, evaluation, and the reliability layer between capable models and trusted software.</p></article>
-    <article><p class="work-meta">Cotality</p><h2>Machine-learning platforms</h2><p>Shared frameworks that helped teams move model workflows onto more consistent, scalable, and maintainable foundations.</p></article>
-    <article><p class="work-meta">Independent</p><h2>Small experiments</h2><p>Developer tools and early products built to learn where useful software might become something more.</p></article>
+    <article class="case-study">
+      <p class="work-meta">Cotality · Enterprise agent platform</p>
+      <h2>A repeatable path from agent prototype to production</h2>
+      <p><strong>Problem.</strong> Engineering teams needed shared production foundations instead of rebuilding orchestration, retrieval, evaluation, and deployment for each agent.</p>
+      <p><strong>My contribution.</strong> As the platform’s technical anchor, I helped establish reusable A2A and MCP orchestration, configuration-driven agentic RAG, and evaluation infrastructure. I personally built three of eight production agents and mentored the engineers responsible for the other five.</p>
+      <p><strong>Outcome.</strong> The platform supports more than ten engineering teams and eight production agents. It reduced an estimated 100-day delivery baseline to 30 days.</p>
+    </article>
+    <article class="case-study">
+      <p class="work-meta">Cotality · Vulnerability remediation</p>
+      <h2>Turning remediation into a closed-loop agent workflow</h2>
+      <p><strong>Problem.</strong> Vulnerability findings needed to move from intake and triage into reliable remediation rather than stop at analysis.</p>
+      <p><strong>My contribution.</strong> I helped design the three-agent prototype and co-designed the remediation agent and its iterative remediation loop.</p>
+      <p><strong>Outcome.</strong> The prototype secured CIO funding and the resulting system reached production.</p>
+    </article>
+    <article class="case-study">
+      <p class="work-meta">Cotality · Current work</p>
+      <h2>Enterprise software factory in Rust</h2>
+      <p><strong>Problem.</strong> Enterprise software delivery needs stronger, repeatable foundations for AI-assisted engineering without giving up reliability or control.</p>
+      <p><strong>My contribution.</strong> I’m the lead engineer on an enterprise-grade software factory being built in Rust.</p>
+      <p><strong>Status.</strong> This is active work in progress, not a finished product or claimed outcome.</p>
+    </article>
   </div>
 </SiteLayout>

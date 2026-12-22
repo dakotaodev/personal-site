@@ -8,6 +8,7 @@ A simple, writing-first personal site built with Astro and deployed to GitHub Pa
 npm install
 npm run dev
 npm run build
+npm run check:links
 npm run preview
 npm run new:post -- "Post title"
 ```
