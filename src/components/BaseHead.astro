@@ -16,15 +16,18 @@ const { title, description, type = 'website' } = Astro.props;
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="generator" content={Astro.generator} />
+<meta name="theme-color" content="#fdfdfb" />
 <link rel="icon" type="image/svg+xml" href={sitePath('/favicon.svg')} />
 <link rel="sitemap" href={sitePath('/sitemap-index.xml')} />
 <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={sitePath('/rss.xml')} />
 <link rel="canonical" href={canonicalURL} />
 
-<title>{title}</title>
+<title>{SITE_TITLE}</title>
 <meta name="description" content={description} />
 <meta property="og:type" content={type} />
 <meta property="og:url" content={canonicalURL} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
